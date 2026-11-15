@@ -1,0 +1,20 @@
+PEQDB Live [0,228][239,363] android.widget.TextView false
+20261111-122640_Qudelix - Project Monolith_d5cb8b0e [307,228][1080,363] android.widget.TextView false
+Images [67,363][343,498] android.widget.Button false
+Audio [365,363][613,498] android.widget.Button false
+Videos [635,363][902,498] android.widget.Button false
+Documents [924,363][1080,498] android.widget.Button false
+Files in 20261111-122640_Qudelix - Project Monolith_d5cb8b0e [68,498][876,667] android.widget.TextView false
+20261111-122640_Qudelix - Project Monolith_d5cb8b0e [169,122][798,198] android.widget.TextView false
+10-band.txt [208,1174][405,1227] android.widget.TextView false
+506 B [208,1227][295,1273] android.widget.TextView false
+12:26 PM [306,1227][451,1273] android.widget.TextView false
+15-band.txt [692,1174][889,1227] android.widget.TextView false
+749 B [692,1227][779,1273] android.widget.TextView false
+12:26 PM [790,1227][935,1273] android.widget.TextView false
+Diffuse-field.txt [208,1803][473,1856] android.widget.TextView false
+4.89 kB [208,1856][322,1902] android.widget.TextView false
+12:26 PM [333,1856][478,1902] android.widget.TextView false
+Equalized-response.txt [692,1803][979,1856] android.widget.TextView false
+4.78 kB [692,1856][806,1902] android.widget.TextView false
+12:26 PM [817,1856][962,1902] android.widget.TextView false

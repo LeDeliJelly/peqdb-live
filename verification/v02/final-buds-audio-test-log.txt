@@ -1,0 +1,13 @@
+a SPOTIFY state=3 position=45582
+METER session=0 rate=48000000 nonzero=511 peak=-1284.8125 rms=-2305.6125
+b SPOTIFY state=3 position=45579
+METER session=0 rate=48000000 nonzero=511 peak=-1223.025 rms=-2268.425
+correction-only SPOTIFY state=3 position=45587
+METER session=0 rate=48000000 nonzero=511 peak=-1292.6125 rms=-2459.4375
+preference-only SPOTIFY state=3 position=45530
+METER session=0 rate=48000000 nonzero=511 peak=-1490.6 rms=-2509.25
+bypass SPOTIFY state=3 position=45522
+METER session=0 rate=48000000 nonzero=511 peak=-918.5875 rms=-1780.175
+a-repeat SPOTIFY state=3 position=45540
+METER session=0 rate=48000000 nonzero=511 peak=-1285.3375 rms=-2309.9375
+Filter-group assertions passed. Measurements require spectral analysis.

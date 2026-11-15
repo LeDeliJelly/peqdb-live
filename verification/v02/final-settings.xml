@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="startOnBoot" value="false" />
+    <boolean name="background" value="true" />
+    <boolean name="preference" value="true" />
+    <boolean name="correction" value="true" />
+    <boolean name="enabled" value="true" />
+</map>

@@ -1,0 +1,120 @@
+{
+  "status": "Choose headphones and open Neural Circle",
+  "route": "Yul's Buds4 Pro \u2022 Bluetooth A2DP",
+  "routeKey": "BT:Yul's Buds4 Pro",
+  "headphone": "SAMSUNG GALAXY BUDS4 PRO",
+  "correctionCount": 12,
+  "preferenceCount": 3,
+  "updates": 12,
+  "preampDb": 0,
+  "enabled": true,
+  "correctionOn": false,
+  "preferenceOn": false,
+  "engine": "Android DynamicsProcessing, 128 bands, 85.333ms frame, approximate magnitude response",
+  "mode": "sessions",
+  "globalEffectId": 283,
+  "globalEnabled": false,
+  "globalControl": true,
+  "filters": {
+    "type": "apply",
+    "correction": [
+      {
+        "type": "LSC",
+        "f0": 37.5,
+        "gain": -5.968,
+        "Q": 0.6267
+      },
+      {
+        "type": "HSC",
+        "f0": 1986.9,
+        "gain": 1.303,
+        "Q": 2.207
+      },
+      {
+        "type": "PK",
+        "f0": 50.4,
+        "gain": -1.621,
+        "Q": 1.059
+      },
+      {
+        "type": "PK",
+        "f0": 571.1,
+        "gain": 1.878,
+        "Q": 1.5408
+      },
+      {
+        "type": "PK",
+        "f0": 1727.4,
+        "gain": 13.674,
+        "Q": 0.4972
+      },
+      {
+        "type": "PK",
+        "f0": 4546.9,
+        "gain": 2.314,
+        "Q": 1.4623
+      },
+      {
+        "type": "PK",
+        "f0": 6518.2,
+        "gain": -3.715,
+        "Q": 1.2842
+      },
+      {
+        "type": "PK",
+        "f0": 1211.6,
+        "gain": -4.746,
+        "Q": 1.8725
+      },
+      {
+        "type": "PK",
+        "f0": 15181.4,
+        "gain": -4.499,
+        "Q": 1.8734
+      },
+      {
+        "type": "PK",
+        "f0": 269.9,
+        "gain": 7.692,
+        "Q": 0.4903
+      },
+      {
+        "type": "PK",
+        "f0": 13635.1,
+        "gain": 16,
+        "Q": 0.4175
+      },
+      {
+        "type": "PK",
+        "f0": 13027.3,
+        "gain": -5.819,
+        "Q": 1.7008
+      }
+    ],
+    "preference": [
+      {
+        "type": "LSC",
+        "f0": 109.0000228881836,
+        "gain": 11.80000114440918,
+        "Q": 0.6000000238418579
+      },
+      {
+        "type": "PK",
+        "f0": 2750.00048828125,
+        "gain": -3.5,
+        "Q": 1.2000000476837158
+      },
+      {
+        "type": "HSC",
+        "f0": 4569.998046875,
+        "gain": 2.9000000953674316,
+        "Q": 0.699999988079071
+      }
+    ],
+    "headphone": "SAMSUNG GALAXY BUDS4 PRO",
+    "position": {
+      "x": 0,
+      "y": 0
+    }
+  }
+}

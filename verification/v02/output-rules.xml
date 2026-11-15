@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="BT:Yul's Buds4 Pro">{&quot;key&quot;:&quot;BT:Yul's Buds4 Pro&quot;,&quot;name&quot;:&quot;Yul's Buds4 Pro • Bluetooth A2DP&quot;,&quot;enabled&quot;:true,&quot;presetId&quot;:&quot;06053130-9849-411e-9a18-34632944492f&quot;}</string>
+    <string name="SPEAKER:built-in">{&quot;key&quot;:&quot;SPEAKER:built-in&quot;,&quot;name&quot;:&quot;Phone speaker&quot;,&quot;enabled&quot;:false,&quot;presetId&quot;:&quot;&quot;}</string>
+    <string name="BT:Qudelix-5K">{&quot;key&quot;:&quot;BT:Qudelix-5K&quot;,&quot;name&quot;:&quot;Qudelix-5K • Bluetooth A2DP&quot;,&quot;enabled&quot;:true,&quot;presetId&quot;:&quot;d5cb8b0e-9df7-49e4-b8ef-6612c7b3d32c&quot;}</string>
+</map>

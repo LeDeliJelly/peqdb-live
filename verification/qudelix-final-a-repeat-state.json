@@ -1,0 +1,134 @@
+{
+  "status": "Media session DSP \u2022 12 correction + 3 preference filters",
+  "route": "Qudelix-5K \u2022 Bluetooth A2DP",
+  "routeKey": "BT:Qudelix-5K",
+  "headphone": "CRINEAR PROJECT MONOLITH",
+  "correctionCount": 12,
+  "preferenceCount": 3,
+  "updates": 11,
+  "preampDb": -19.56068133946328,
+  "enabled": true,
+  "correctionOn": true,
+  "preferenceOn": true,
+  "outputSampleRate": 44100,
+  "fftSize": 4096,
+  "fftWindowMs": 92.87981859410431,
+  "engine": "Android DynamicsProcessing, 128 bands, 85.333ms frame, approximate magnitude response",
+  "mode": "sessions",
+  "globalEffectId": -1,
+  "effectSessions": [
+    6129
+  ],
+  "globalEnabled": false,
+  "globalControl": false,
+  "filters": {
+    "type": "apply",
+    "correction": [
+      {
+        "type": "LSC",
+        "f0": 42.7,
+        "gain": -0.977,
+        "Q": 0.834
+      },
+      {
+        "type": "HSC",
+        "f0": 952.6,
+        "gain": -0.103,
+        "Q": 2.2792
+      },
+      {
+        "type": "PK",
+        "f0": 64.5,
+        "gain": -3.44,
+        "Q": 0.4813
+      },
+      {
+        "type": "PK",
+        "f0": 7369.9,
+        "gain": 11.51,
+        "Q": 0.4001
+      },
+      {
+        "type": "PK",
+        "f0": 803.6,
+        "gain": 9.043,
+        "Q": 0.5394
+      },
+      {
+        "type": "PK",
+        "f0": 7418.5,
+        "gain": -1.863,
+        "Q": 2.2726
+      },
+      {
+        "type": "PK",
+        "f0": 1955.2,
+        "gain": 3.984,
+        "Q": 0.6547
+      },
+      {
+        "type": "PK",
+        "f0": 16000,
+        "gain": 14.91,
+        "Q": 0.4364
+      },
+      {
+        "type": "PK",
+        "f0": 14422.8,
+        "gain": -7.804,
+        "Q": 1.0262
+      },
+      {
+        "type": "PK",
+        "f0": 2602.8,
+        "gain": 5.575,
+        "Q": 1.4997
+      },
+      {
+        "type": "PK",
+        "f0": 234,
+        "gain": 6.702,
+        "Q": 0.6069
+      },
+      {
+        "type": "PK",
+        "f0": 36,
+        "gain": -0.43,
+        "Q": 0.8383
+      }
+    ],
+    "preference": [
+      {
+        "type": "LSC",
+        "f0": 109.0000228881836,
+        "gain": 11.80000114440918,
+        "Q": 0.6000000238418579
+      },
+      {
+        "type": "PK",
+        "f0": 2750.00048828125,
+        "gain": -3.5,
+        "Q": 1.2000000476837158
+      },
+      {
+        "type": "HSC",
+        "f0": 4569.998046875,
+        "gain": 2.9000000953674316,
+        "Q": 0.699999988079071
+      }
+    ],
+    "headphone": "CRINEAR PROJECT MONOLITH",
+    "selection": [
+      "CRINEAR PROJECT MONOLITH",
+      "Super Review",
+      ""
+    ],
+    "position": {
+      "x": 0,
+      "y": 0,
+      "mirror": true,
+      "rotation": 1.7627133646374007
+    },
+    "routeKey": "BT:Qudelix-5K"
+  }
+}

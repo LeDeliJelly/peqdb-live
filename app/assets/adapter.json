@@ -1,0 +1,111 @@
+{
+  "sha256": "a4c3b0e06345569d70438cea97619bb4097919ac42a08afcf1489d17554ec511",
+  "upstream": "https://peqdb.com/assets/index-BKifcGE3.js",
+  "patches": [
+    {
+      "name": "native filter handoff",
+      "from": "function TS(e,t,n=0){",
+      "to": "function TS(e,t,n=0){window.__peqApply(t);return;"
+    },
+    {
+      "name": "no preview gain",
+      "from": "function yS(e,t){",
+      "to": "function yS(e,t){return;"
+    },
+    {
+      "name": "external media player",
+      "from": "function TA(e,t){M(t,!0);",
+      "to": "function TA(e,t){window.__peqExternalPlayer(e,t);return;M(t,!0);"
+    },
+    {
+      "name": "no per-song loudness matching",
+      "from": "function Ew(e,t,n,r=[]){",
+      "to": "function Ew(e,t,n,r=[]){return 0;"
+    },
+    {
+      "name": "no example music decoding",
+      "from": "Promise.all([fetch(AH).then(e=>e.arrayBuffer()),fetch(jH).then(e=>e.arrayBuffer()),fetch(MH).then(e=>e.arrayBuffer())]).then(([e,t,n])=>{V(s)||(I(s,_([{data:e,filename:`Inner Cell`},{data:t,filename:`Dropping Out of School`},{data:n,filename:`Mortals`}]),!0),h.mark(`songs`))}),Sw().then(e=>{I(c,e,!0),h.mark(`loudness`)}),",
+      "to": "I(s,[],!0),h.mark(`songs`),I(c,{},!0),h.mark(`loudness`),"
+    },
+    {
+      "name": "single threaded model",
+      "from": "async function v(){return rU.wasm.wasmPaths=",
+      "to": "async function v(){return rU.wasm.numThreads=1,rU.wasm.wasmPaths="
+    },
+    {
+      "name": "correction grouping",
+      "from": "I(m,e.comp,!0),I(r,n.Circle,!0)",
+      "to": "e.comp=window.__peqRestore?.correction&&JSON.stringify(window.__peqRestore.selection)===JSON.stringify(l.phone)?window.__peqRestore.correction:e.comp,I(m,e.comp,!0),window.__peqSetCorrection(e.comp,V(o),`circle`),I(r,n.Circle,!0)"
+    },
+    {
+      "name": "preset grouping",
+      "from": "I(p,e,!0),xS(t.sys,jS(-e.gain-.5))",
+      "to": "I(p,e,!0),window.__peqSetCorrection(e.filters,V(o),`preset`),xS(t.sys,jS(-e.gain-.5))"
+    },
+    {
+      "name": "prepare real exports without leaving circle",
+      "from": "async function te(e,r,i,a){let c=n.getSelected();",
+      "to": "window.__peqMakeResult=async()=>{await window.__peqPending;let state=JSON.parse(JSON.stringify(window.__peqLast));let[x,y]=b(V(i),V(a),V(l),V(u));let result=await RS(t.sessionToken,x,y,E);return {state,result}};async function te(e,r,i,a){let c=n.getSelected();"
+    },
+    {
+      "name": "circle position",
+      "from": "async function te(e,r,i,a){let c=n.getSelected();",
+      "to": "async function te(e,r,i,a){window.__peqPosition={x:e,y:r,mirror:i,rotation:a};let c=n.getSelected();"
+    },
+    {
+      "name": "diagnostic circle control",
+      "from": "function JG(e,t){M(t,!0);let n,r=F(!1),i=F(0),a=F(0),o,s,c=F(!1),l=F(!1),u=F(0),d=F(0);",
+      "to": "function JG(e,t){M(t,!0);let n,r=F(!1),i=F(0),a=F(0),o,s,c=F(!1),l=F(!1),u=F(0),d=F(0);window.__peqMove=(x,y)=>{I(i,x),I(a,y)};"
+    },
+    {
+      "name": "start existing headphone",
+      "from": "function b(){FS(l).then",
+      "to": "window.__peqStart=(phone)=>y({circle:true,phone,measurement:null,target:null,filters:null});if(window.__peqRestore?.selection)window.__peqStart(window.__peqRestore.selection);function b(){FS(l).then"
+    },
+    {
+      "name": "remember headphone selection",
+      "from": "function y(e,t){t&&(I(s,t,!0),h.mark(`songs`)),l=e",
+      "to": "function y(e,t){window.__peqSelection=e.phone;t&&(I(s,t,!0),h.mark(`songs`)),l=e"
+    },
+    {
+      "name": "remember preset selection",
+      "from": "function x(e,t){t&&(I(s,t,!0),h.mark(`songs`)),f=e",
+      "to": "function x(e,t){window.__peqSelection=e.phone;t&&(I(s,t,!0),h.mark(`songs`)),f=e"
+    },
+    {
+      "name": "restore circle coordinates",
+      "from": "p(!0),o=ee(0,0,V(l),V(u))",
+      "to": "p(!0),window.__peqRestoreCircle({mirror:e=>I(l,e),rotation:e=>I(u,e),visual:e=>I(d,e),x:e=>I(i,e),y:e=>I(a,e)}),o=ee(0,0,V(l),V(u))"
+    },
+    {
+      "name": "capture intended results view",
+      "from": "function NV(e,t){M(t,!0);",
+      "to": "function NV(e,t){window.__peqShowResult(t.result,t.personalized,t.headphone);M(t,!0);"
+    },
+    {
+      "name": "native result downloads",
+      "from": "function i(e,n,r=!0){let i=document.createElement(`a`);",
+      "to": "function i(e,n,r=!0){window.__peqDownload(e,n);return;let i=document.createElement(`a`);"
+    },
+    {
+      "name": "restore finalized view",
+      "from": "let x,S=0,C=F(0),w=F(0),T,E=[],D=F(void 0),O=F(!1),k=F(void 0);",
+      "to": "let x,S=0,C=F(0),w=F(0),T,E=[],D=F(window.__peqRestore?.view===`result`?window.__peqRestore.result:void 0),O=F(!1),k=F(void 0);"
+    },
+    {
+      "name": "await circle inference",
+      "from": "Hn(()=>{V(D)||te(V(i),V(a),V(l),V(u))})",
+      "to": "Hn(()=>{V(D)||(window.__peqView=`circle`,window.__peqPending=te(V(i),V(a),V(l),V(u)))})"
+    },
+    {
+      "name": "finalize current inference",
+      "from": "try{let[e,n]=b(V(i),V(a),V(l),V(u)),r=await RS(t.sessionToken,e,n,E);",
+      "to": "try{await window.__peqPending;let[e,n]=b(V(i),V(a),V(l),V(u)),r=await RS(t.sessionToken,e,n,E);"
+    },
+    {
+      "name": "no browser playback or silent audio session",
+      "from": "function wS(e){`audioSession`in navigator&&(navigator.audioSession.type=e?`play-and-record`:`playback`);let t=new AudioContext({sampleRate:48e3}),n=t.createAnalyser();n.fftSize=1024,n.smoothingTimeConstant=.1,n.minDecibels=-80,n.maxDecibels=-20;let r=t.createGain();r.gain.value=0,n.connect(r);let i={analyser:n,gain:r,peq:void 0,ready:void 0,ctx:t,baseGain:0,songGain:1,userGain:1,eqGain:1};return i.ready=CS(t,r,15,6).then(e=>{i.peq=e}),i}",
+      "to": "function wS(e){let ctx={sampleRate:48000,currentTime:0},analyser={context:ctx,frequencyBinCount:512,getByteFrequencyData:a=>a.fill(0),getFloatTimeDomainData:a=>a.fill(0)};let sys={ctx,analyser,gain:{gain:{value:0}},peq:{n:64,type:`live`},baseGain:0,songGain:1,userGain:1,eqGain:1};sys.ready=Promise.resolve();window.__peqSys=sys;return sys}"
+    }
+  ]
+}

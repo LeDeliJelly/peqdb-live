@@ -1,0 +1,12 @@
+.tools/
+build/
+research/
+*.keystore
+*.apk
+*.idsig
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key

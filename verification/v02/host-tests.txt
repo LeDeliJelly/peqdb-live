@@ -1,0 +1,6 @@
+600 original-site coefficient comparisons passed; maximum absolute difference 1.7763568394002505e-15
+Correction retention, live preference updates, route binding, bypass, and grouping failure checks passed
+Finalize uses the actual result while retaining component groups; manual save includes every original export
+Adapted Neural Circle inference path sends correction + preference and saves coordinates
+Prepared 21 verified adapter patches
+All 8 real PEQDB exports verified, including all 384 frequency/amplitude pairs per curve; missing data rejected

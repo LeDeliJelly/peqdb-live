@@ -1,0 +1,6 @@
+Saved EQs [140,189][940,265] android.widget.TextView false
+Monolith [117,288][963,414] android.widget.EditText false
+Qudelix - Project Monolith
+CRINEAR PROJECT MONOLITH · Nov 11, 12:26 [117,414][963,592] android.widget.TextView false
+TRASH [106,1376][299,1528] android.widget.Button false
+CLOSE [790,1376][974,1528] android.widget.Button false
